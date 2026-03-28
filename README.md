@@ -9,7 +9,7 @@
 | | |
 |---|---|
 | ![Chop selection](Screenshots/chopSelection.PNG) | ![Chop playing](Screenshots/chopPlaying.PNG) |
-| ![Patterns & recordings](Screenshots/patternRecording.png) | ![Piano roll](Screenshots/pianoRoll.PNG) |
+| ![Patterns & recordings](Screenshots/patternRecordings.png) | ![Piano roll](Screenshots/pianoRoll.PNG) |
 
 ---
 
