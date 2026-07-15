@@ -1,6 +1,6 @@
 # POCKET CHOP
 
-> A professional sample slicer and step sequencer for iPad, built entirely in Swift Playgrounds.
+> A professional sample slicer and step sequencer for iPad, built entirely in Swift Playgrounds (v4.5.1).
 
 ![Platform](https://img.shields.io/badge/platform-iPadOS%2018.1+-black?style=flat-square)
 ![Swift](https://img.shields.io/badge/swift-5.9-orange?style=flat-square)
