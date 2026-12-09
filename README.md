@@ -1,3 +1,6 @@
+> [!TIP]
+> 📱 **PocketChop is now on the App Store!** This repo is the original Swift Playgrounds version. The App Store release is a separate, different app: see its product page → **[haartt/PocketChop](https://github.com/haartt/PocketChop)**
+
 # POCKET CHOP
 
 > A professional sample slicer and step sequencer for iPad, built entirely in Swift Playgrounds (v4.5.1).
