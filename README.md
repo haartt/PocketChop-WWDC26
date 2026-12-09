@@ -1,7 +1,8 @@
-> [!TIP]
-> 📱 **PocketChop is now on the App Store!** This repo is the original Swift Playgrounds version. The App Store release is a separate, different app: see its product page → **[haartt/PocketChop](https://github.com/haartt/PocketChop)**
->
-> <a href="https://apps.apple.com/it/app/pocketchop/id6770474050?l=en-GB"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+[![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-black?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/it/app/pocketchop/id6770474050?l=en-GB)
+
+**PocketChop is now on the App Store.** This repo is the original Swift Playgrounds version; the App Store release is a separate app → [haartt/PocketChop](https://github.com/haartt/PocketChop)
+
+---
 
 # POCKET CHOP
 
